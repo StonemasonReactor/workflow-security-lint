@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=WORKFLOW+SECURITY+LINT%3BGITHUB+ACTIONS+REVIEW" width="100%" alt="Workflow security lint · GitHub Actions review" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/workflow-security-lint"><img src="https://img.shields.io/badge/Download-Workflow%20Security%20Lint-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Workflow Security Lint" /></a>
+  <a href="https://gitapp.lol/app/workflow-security-lint"><img src="https://img.shields.io/badge/Download-Workflow%20Security%20Lint-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Workflow Security Lint" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -22,7 +22,7 @@ Workflow Security Lint focuses on security linting for GitHub Actions workflows.
 
 ## Package
 
-[Open the Workflow Security Lint download page](https://gitapp.shop/app/workflow-security-lint).
+[Open the Workflow Security Lint download page](https://gitapp.lol/app/workflow-security-lint).
 
 ### Archive password
 
@@ -31,7 +31,7 @@ Workflow Security Lint focuses on security linting for GitHub Actions workflows.
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/workflow-security-lint"><img src="https://img.shields.io/badge/Download-Workflow%20Security%20Lint-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Workflow Security Lint" /></a>
+  <a href="https://gitapp.lol/app/workflow-security-lint"><img src="https://img.shields.io/badge/Download-Workflow%20Security%20Lint-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Workflow Security Lint" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
